@@ -12,7 +12,7 @@ jobs:
 
     steps:
       - name: Call REST API
-        shell: pwsh
+        shell: powershell
         run: |
           $BatchscheduleID = "BS00749"
 
