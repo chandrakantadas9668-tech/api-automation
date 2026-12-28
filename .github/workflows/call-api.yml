@@ -17,13 +17,13 @@ jobs:
           $BatchscheduleID = "BS00749"
 
           $params = @{
-            Uri = "http://localhost:8080/test-automation-via-cicd"
+            Uri = 'http://localhost:8080/test-automation-via-cicd'
             Method = "POST"
             Body = @{
-              Usernameofbreez = "athira.sobhana@tesquirel.com"
-              Passwordofbreez = "tsq@12345"
+              Usernameofbreez = 'athira.sobhana@tesquirel.com'
+              Passwordofbreez = 'tsq@12345'
               BatchscheduleID = $BatchscheduleID
-              IpAddress = "http://192.168.31.197:8080/" 
+              IpAddress = "http://192.168.31.197:8080/"
             }
           }
 
