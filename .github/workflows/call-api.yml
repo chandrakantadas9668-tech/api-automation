@@ -23,7 +23,7 @@ jobs:
               Usernameofbreez = "athira.sobhana@tesquirel.com"
               Passwordofbreez = "tsq@12345"
               BatchscheduleID = $BatchscheduleID
-              IpAddress = "http://192.168.31.197:8080/"
+              IpAddress = "http://192.168.31.197:8080/" 
             }
           }
 
